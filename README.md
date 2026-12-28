@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AgriFood Link
 
 AgriFood Link connects food donors with registered recipient organizations to coordinate surplus listings, requests, and delivery handoffs. Its match ranking and surplus estimate are deterministic, explainable rules; no trained machine-learning model or verified real-world waste reduction is claimed.
@@ -71,3 +72,6 @@ See [testing and evaluation](docs/testing-and-evaluation.md), [system architectu
 ## Operational notes
 
 This is a functional starter implementation. Before production, add automated API integration tests against a replica-set MongoDB, stronger admin provisioning/2FA, audit logging, data-retention controls, observability, and transactional multi-document coordination. Configure Atlas network access, database least privilege, TLS, and secret storage. Follow local food-safety rules; platform confirmation is not a food safety certification.
+=======
+# AgriFood-Link
+>>>>>>> e473522e43ee43cd70985d8eca9b4a6f88be7166
