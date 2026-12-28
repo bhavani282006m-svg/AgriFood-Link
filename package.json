@@ -1,0 +1,16 @@
+{
+  "name": "agrifood-link",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-enabled food surplus reporting and redistribution platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
