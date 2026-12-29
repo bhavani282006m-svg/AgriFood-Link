@@ -1,8 +1,8 @@
 import axios from "axios";
 
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "/api",
-  headers: { "Content-Type": "application/json" }
+  baseURL: `${(import.meta.env.VITE_API_URL || "/api").replace(/\/+$/, "")}/api`,
+  headers: { "Content-Type": "application/json" },
 });
 
 api.interceptors.request.use((config) => {
@@ -12,5 +12,9 @@ api.interceptors.request.use((config) => {
 });
 
 export function getErrorMessage(error) {
-  return error.response?.data?.message || error.message || "Something went wrong. Please try again.";
+  return (
+    error.response?.data?.message ||
+    error.message ||
+    "Something went wrong. Please try again."
+  );
 }
